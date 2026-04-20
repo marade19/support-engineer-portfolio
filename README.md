@@ -9,7 +9,7 @@
 
 **Maryam Adepoju** — Technical Support Specialist at Tyms (FinTech), Lagos, Nigeria.
 
-I've spent 3+ years resolving complex product, API, and database issues for FinTech customers — and now I'm formalising those skills into a Support Engineering career path. I'm building toward roles at companies like Paystack, Flutterwave, Kuda, Stripe, and Zendesk.
+I've spent 3+ years resolving complex product, and technical issues, upskills myself with API Troubleshooting, Database log, and now I'm formalising those skills into a Support Engineering career path. I'm building toward roles at companies like Paystack, Flutterwave, Kuda, Stripe, and Zendesk.
 
 📩 maryam.adepoju.am@gmail.com
 
@@ -28,7 +28,7 @@ Specialist            Engineer                                   Engineer
 
 ---
 
-## 📚 Learning Plan — 6 Months
+## 📚 Learning Plan: 6 Months
 
 ### Phase 1: Core Technical Foundation ✅ In Progress
 | Skill | Resource | Status |
@@ -40,7 +40,7 @@ Specialist            Engineer                                   Engineer
 ### Phase 2: API Troubleshooting & Linux
 | Skill | Resource | Status |
 |---|---|---|
-| Linux CLI & log analysis | Coursera (Completed) + shell scripting | 🟢 Active |
+| Linux CLI & log analysis | Coursera (In progress) + shell scripting | 🟢 Active |
 | API error log analysis | Hands-on lab (this repo) | 🟢 Active |
 | System Administration | Coursera (Completed 2024) | ✅ Done |
 
@@ -89,7 +89,7 @@ Specialist            Engineer                                   Engineer
 
 ## 💼 Current Role
 
-**Technical Support Specialist** — Tyms Financial Services (June 2022 – Present)
+**Technical Support Specialist** — Tyms  (June 2022 – Present)
 - Triaging API errors, database issues, and product bugs
 - Writing SQL queries to investigate transaction anomalies
 - Collaborating with engineering team on escalated incidents
